@@ -8,7 +8,7 @@ test('popup',async({})=>{
 await page1.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
 
 await page1.waitForTimeout(5000)
-const promise=context.waitForEvent('page')
+const promise=gitcontext.waitForEvent('page')
 await page1.locator('//a[@href="http://www.orangehrm.com"]').click()
 const newpage=await promise;
 
@@ -17,4 +17,6 @@ await expect(newpage).toHaveTitle('OrangeHRM: All in One HR Software for Busines
 
 
 await page1.waitForTimeout(5000)
+
+await page1.close()
 })
