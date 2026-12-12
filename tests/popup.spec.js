@@ -15,7 +15,7 @@ const newpage=await promise;
 
 await expect(newpage).toHaveTitle('OrangeHRM: All in One HR Software for Businesses | OrangeHRM')
 
-
+await page1.mouse.wheel(0,2000)
 await page1.waitForTimeout(5000)
 
 await page1.close()
