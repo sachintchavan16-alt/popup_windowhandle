@@ -8,7 +8,7 @@ test('popup',async({})=>{
 await page1.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
 
 await page1.waitForTimeout(5000)
-const promise=gitcontext.waitForEvent('page')
+const promise=context.waitForEvent('page')
 await page1.locator('//a[@href="http://www.orangehrm.com"]').click()
 const newpage=await promise;
 
