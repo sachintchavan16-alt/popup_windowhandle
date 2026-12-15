@@ -26,15 +26,39 @@ async url(){
 
 async validuser(){
 
-const us=await this.page.locator('#username');
+const us=await this.page.locator(this.username);
 await us.fill(this.data.username)
 }
 
 async invaliduser(){
 
-const us=await this.page.locator('#username');
+const us=await this.page.locator(this.username);
 await us.fill(this.data.invuser)
 }
+
+async validpassword(){
+
+const pass=await this.page.getByPlaceholder(this.password)
+await pass.fill(this.data.passw)
+
+}
+
+async validmail(){
+
+const em=this.page.locator(this.email)
+em.fill(this.data.eid)
+
+}
+
+async datepicker(){
+ const date=this.page.locator(this.date)
+ await date.click()
+
+
+
+}
+
+
 }
 
 
