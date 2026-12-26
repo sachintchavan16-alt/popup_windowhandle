@@ -77,5 +77,12 @@ export default defineConfig({
   //   url: 'http://localhost:3000',
   //   reuseExistingServer: !process.env.CI,
   // },
+
+    webServer: {
+    command: 'npx http-server -p 8080 -a 127.0.0.1 -c-1',
+    url: 'http://localhost:8080/ShopPractice.html',
+    reuseExistingServer: !process.env.CI,
+  },
+
 });
 
